@@ -7,5 +7,8 @@
 * Improved observability with Micrometer and Micrometer Tracing
 * Support for Jakarta EE 10 with an EE 9 baseline
 
+*https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Migration-Guide
+*https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Release-Notes
 
+*https://spring.io/blog/2022/11/24/spring-boot-3-0-goes-ga
 
